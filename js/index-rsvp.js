@@ -1442,34 +1442,38 @@ document.addEventListener("DOMContentLoaded", () => {
 
   }
 
+  // function controlRoses(play) {
+  //   const roses = ui.fallingRoses;
+
+  //   if (!roses) return;
+
+  //   window.clearTimeout(rosesStartTimeout);
+
+  //   if (!play) {
+  //     roses.stop?.();
+  //     roses.style.display = "none";
+  //     return;
+  //   }
+
+  //   roses.style.display = "block";
+
+  //   rosesStartTimeout = window.setTimeout(async () => {
+  //     try {
+  //       await customElements.whenDefined("lottie-player");
+
+  //       roses.stop();
+  //       roses.play();
+  //     } catch (error) {
+  //       console.warn(
+  //         "[INDEX RSVP] Could not play falling roses:",
+  //         error
+  //       );
+  //     }
+  //   }, 150);
+  // }
   function controlRoses(play) {
-
-    if (!ui.fallingRoses) return;
-
-    window.clearTimeout(rosesStartTimeout);
-
-    ui.fallingRoses.style.display = play ? "block" : "none";
-
-    try { ui.fallingRoses.stop?.(); } catch (error) {
-
-      console.warn("[INDEX RSVP] Could not stop falling roses:", error);
-
-    }
-
-    if (play) {
-
-      rosesStartTimeout = window.setTimeout(() => {
-
-        try { ui.fallingRoses?.play?.(); } catch (error) {
-
-          console.warn("[INDEX RSVP] Could not play falling roses:", error);
-
-        }
-
-      }, 50);
-
-    }
-
+    // Temporarily disabled falling roses animation.
+    return;
   }
 
   function showSuccess(guestName, attendance) {
