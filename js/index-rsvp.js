@@ -56,7 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     "HANNAH CAMPAÑANO": "Sand Sponsor",
 
-    "WINSEL INGLESIAS": "Veil Sponsor",
+    "JEFFRY ENGUITO": "Veil Sponsor",
 
     "JOSEPHINE LACERNA": "Veil Sponsor",
 
@@ -182,7 +182,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     "LOURDES OCONER",
 
-    "JEFF ENGUITO",
+    "JEFFRY ENGUITO",
 
     "RIEGENE MARMETO",
 
