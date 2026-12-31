@@ -240,6 +240,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     "JONA VILLARUEL",
 
+     "MANNIX OCONER",
+
+    "GAIL OCONER",
+
   ];
 
   const get = (id) => document.getElementById(id);
